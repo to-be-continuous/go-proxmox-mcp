@@ -9,6 +9,7 @@ jobs:
   unit:
     name: Race Tests, Coverage Gate, and Hardened Build
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     permissions:
       contents: read
     steps:
