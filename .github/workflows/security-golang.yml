@@ -9,6 +9,7 @@ jobs:
   security:
     name: gosec, govulncheck, OSV, Semgrep, Conftest, and Trivy SBOM
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     permissions:
       contents: read
       security-events: write  # Upload gosec, osv-scanner, and Trivy SARIF reports
